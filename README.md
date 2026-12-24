@@ -3,7 +3,7 @@
   <img alt="Matheus Costa: Programação + Odontologia + Astrofotografia" src="assets/banner-claro.svg" width="100%">
 </picture>
 
-Sou estudante de Odontologia na Unitri e crio ferramentas para estudar e atender melhor. Nas noites de céu limpo, fotografo o céu profundo.
+Estudante de Odontologia. Nas noites limpas, fotografo o céu profundo.
 
 ## O que eu estudo / What I'm learning
 
