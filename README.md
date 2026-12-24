@@ -3,7 +3,8 @@
   <img alt="Matheus Costa: Programação + Odontologia + Astrofotografia" src="assets/banner-claro.svg" width="100%">
 </picture>
 
-Estudante de Odontologia. Nas noites limpas, fotografo o céu profundo.
+Estudante de Odontologia. 
+Em noites limpas, fotografo o céu profundo.
 
 ## O que eu estudo / What I'm learning
 
