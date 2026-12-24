@@ -55,7 +55,7 @@ Em noites limpas, fotografo o céu profundo.
 ## Astrofotografia
 
 <p>
-  <a href="https://github.com/SOU-EU-MATHEUS/astrofotografia"><img alt="Alvos para fotografar" src="https://img.shields.io/badge/Alvos_para_fotografar-6E56CF?style=for-the-badge"></a>
+  <a href="https://sou-eu-matheus.github.io/astrofotografia/"><img alt="Alvos para fotografar" src="https://img.shields.io/badge/Alvos_para_fotografar-6E56CF?style=for-the-badge"></a>
 </p>
 
 - **Alvos para fotografar:** nebulosas, galáxias e aglomerados com a melhor época e o tempo de exposição de cada um.
