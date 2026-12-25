@@ -16,8 +16,6 @@ Em noites limpas, fotografo o céu profundo.
   <img alt="JavaScript" title="JavaScript" height="34" width="44" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
   <img alt="TypeScript" title="TypeScript" height="34" width="44" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
   <img alt="React" title="React" height="34" width="44" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img alt="Sass" title="Sass" height="34" width="44" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg">
-  <img alt="Vue" title="Vue" height="34" width="44" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg">
 </p>
 
 **Odontologia / Dentistry**
