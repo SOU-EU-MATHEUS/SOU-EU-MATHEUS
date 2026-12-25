@@ -44,12 +44,12 @@ Em noites limpas, fotografo o céu profundo.
 
 <p>
   <a href="https://sou-eu-matheus.github.io/guia-odonto1/"><img alt="Guia Clínico" src="https://img.shields.io/badge/Guia_Clínico-0F8A83?style=for-the-badge"></a>
-  <a href="https://sou-eu-matheus.github.io/guia-odonto1/corpo-e-boca/"><img alt="Corpo e Boca" src="https://img.shields.io/badge/Corpo_e_Boca-C94F66?style=for-the-badge"></a>
+  <a href="https://sou-eu-matheus.github.io/guia-odonto1/corpo-e-boca/"><img alt="MIP - Anatomia" src="https://img.shields.io/badge/MIP_--_Anatomia-C94F66?style=for-the-badge"></a>
   <a href="https://sou-eu-matheus.github.io/guia-odonto1/simulador/"><img alt="Simulador de Dentista" src="https://img.shields.io/badge/Simulador_de_Dentista-2F7FD6?style=for-the-badge"></a>
 </p>
 
 - **Guia Clínico:** procedimentos, anatomia, lesões bucais e doses para consultar no celular.
-- **Corpo e Boca:** termos técnicos, órgãos, boca e formação dos dentes.
+- **MIP - Anatomia:** termos técnicos, órgãos, boca e formação dos dentes.
 - **Simulador de Dentista:** jogo de casos clínicos com radiografias e gestão da clínica.
 
 ## Astrofotografia
