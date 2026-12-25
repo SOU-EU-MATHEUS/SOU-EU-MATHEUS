@@ -44,11 +44,13 @@ Em noites limpas, fotografo o céu profundo.
   <a href="https://sou-eu-matheus.github.io/guia-odonto1/"><img alt="Guia Clínico" src="assets/botoes/guia-clinico.svg" height="40"></a>
   <a href="https://sou-eu-matheus.github.io/guia-odonto1/corpo-e-boca/"><img alt="MIP - Anatomia" src="assets/botoes/mip-anatomia.svg" height="40"></a>
   <a href="https://sou-eu-matheus.github.io/guia-odonto1/simulador/"><img alt="Simulador de Dentista" src="assets/botoes/simulador.svg" height="40"></a>
+  <a href="https://sou-eu-matheus.github.io/guia-odonto1/diagnostico-pulpar/"><img alt="Diagnóstico Pulpar" src="assets/botoes/diagnostico-pulpar.svg" height="40"></a>
 </p>
 
 - **Guia Clínico:** procedimentos, anatomia, lesões bucais e doses para consultar no celular.
 - **MIP - Anatomia:** termos técnicos, órgãos, boca e formação dos dentes.
 - **Simulador de Dentista:** jogo de casos clínicos com radiografias e gestão da clínica.
+- **Diagnóstico Pulpar:** casos de endodontia para treinar da queixa do paciente ao diagnóstico da polpa.
 
 ## Astrofotografia
 
