@@ -43,9 +43,9 @@ Em noites limpas, fotografo o céu profundo.
 ## Projetos de odontologia
 
 <p>
-  <a href="https://sou-eu-matheus.github.io/guia-odonto1/"><img alt="Guia Clínico" src="https://img.shields.io/badge/Guia_Clínico-0F8A83?style=for-the-badge"></a>
-  <a href="https://sou-eu-matheus.github.io/guia-odonto1/corpo-e-boca/"><img alt="MIP - Anatomia" src="https://img.shields.io/badge/MIP_--_Anatomia-C94F66?style=for-the-badge"></a>
-  <a href="https://sou-eu-matheus.github.io/guia-odonto1/simulador/"><img alt="Simulador de Dentista" src="https://img.shields.io/badge/Simulador_de_Dentista-2F7FD6?style=for-the-badge"></a>
+  <a href="https://sou-eu-matheus.github.io/guia-odonto1/"><img alt="Guia Clínico" src="assets/botoes/guia-clinico.svg" height="40"></a>
+  <a href="https://sou-eu-matheus.github.io/guia-odonto1/corpo-e-boca/"><img alt="MIP - Anatomia" src="assets/botoes/mip-anatomia.svg" height="40"></a>
+  <a href="https://sou-eu-matheus.github.io/guia-odonto1/simulador/"><img alt="Simulador de Dentista" src="assets/botoes/simulador.svg" height="40"></a>
 </p>
 
 - **Guia Clínico:** procedimentos, anatomia, lesões bucais e doses para consultar no celular.
@@ -55,7 +55,7 @@ Em noites limpas, fotografo o céu profundo.
 ## Astrofotografia
 
 <p>
-  <a href="https://sou-eu-matheus.github.io/astrofotografia/"><img alt="Alvos para fotografar" src="https://img.shields.io/badge/Alvos_para_fotografar-6E56CF?style=for-the-badge"></a>
+  <a href="https://sou-eu-matheus.github.io/astrofotografia/"><img alt="Alvos para fotografar" src="assets/botoes/astrofotografia.svg" height="40"></a>
 </p>
 
 - **Alvos para fotografar:** nebulosas, galáxias e aglomerados com a melhor época e o tempo de exposição de cada um.
@@ -63,8 +63,8 @@ Em noites limpas, fotografo o céu profundo.
 ## Outros projetos
 
 <p>
-  <a href="https://portfolio-beta-matheus.vercel.app/"><img alt="Portfólio" src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=About.me&logoColor=white"></a>
-  <a href="https://sou-eu-matheus.github.io/ingles-topico-01/"><img alt="Prática de inglês" src="https://img.shields.io/badge/Prática_de_inglês-BC4C00?style=for-the-badge"></a>
+  <a href="https://portfolio-beta-matheus.vercel.app/"><img alt="Portfólio" src="assets/botoes/portfolio.svg" height="40"></a>
+  <a href="https://sou-eu-matheus.github.io/ingles-topico-01/"><img alt="Prática de inglês" src="assets/botoes/ingles.svg" height="40"></a>
 </p>
 
 ## Contato
